@@ -2,11 +2,13 @@
 
 **Next-generation games. Older hardware. Open-source innovation.**
 
-An independent graphics research lab initiated and sponsored by World Finance. We measure what older GPUs can actually render and publish the workload, raw timings and image-quality cost. Software, research data and participation are freely available. [Português](README.pt-BR.md) · [Website](https://luizendIA.github.io/worldfinance-legacy-gaming/) · [Discussions](https://github.com/luizendIA/worldfinance-legacy-gaming/discussions)
+An independent graphics research lab initiated and sponsored by World Finance. We measure what older GPUs can actually render and publish the workload, raw timings and image-quality cost. Software, research data and participation are freely available. [PortuguÃªs](README.pt-BR.md) Â· [Website](https://luizendIA.github.io/worldfinance-legacy-gaming/) Â· [Discussions](https://github.com/luizendIA/worldfinance-legacy-gaming/discussions)
+
+[WordFinance Polaris AMD 1.0 · GTA VI · RX 570 · 360p](polaris-amd/README.md)
 
 ### First result
 
-On a physical Radeon RX 570, our original terrain scene took **4.343 ms** at 1280 × 720 and **1.505 ms** at 640 × 360 with bilinear upscaling to the same output. These are medians of four run medians for two GPU passes. RGB RMSE was 7.613/255. D3D12 reported Shader Model 6.5 and Mesh Shader Tier 0. GTA VI remains untested. [Method, hardware matrix and raw samples](benchmarks/README.md) · [Feasibility report](reports/rx570.md)
+On a physical Radeon RX 570, our original terrain scene took **4.343 ms** at 1280 Ã— 720 and **1.505 ms** at 640 Ã— 360 with bilinear upscaling to the same output. These are medians of four run medians for two GPU passes. RGB RMSE was 7.613/255. D3D12 reported Shader Model 6.5 and Mesh Shader Tier 0. This first benchmark used synthetic terrain. [Method, hardware matrix and raw samples](benchmarks/README.md) Â· [Feasibility report](reports/rx570.md)
 
 ![Terrain v1 rendered on the reference RX 570](docs/terrain.png)
 
@@ -27,7 +29,7 @@ python tools/summarize.py run-1.json run-2.json
 
 ### Reference and licensing
 
-Marvisak and the VIctory contributors authored the reference project. Its pinned tree includes a BCPack data table expressly excluded from the upstream license. This public lab has an independent Git history and an original renderer. The research credits and links to VIctory preserve the provenance trail. This project has no affiliation with Rockstar Games. Lab source and generated materials are offered under GPL-3.0-or-later. [Pinned upstream](https://github.com/Marvisak/VIctory/tree/ffe310eb2098e52169f4c44db5ffdabf43a72622) · [Redistribution and audit decision](reports/upstream-review.md) · [License](LICENSE)
+Marvisak and the VIctory contributors authored the reference project. Its pinned tree includes a BCPack data table expressly excluded from the upstream license. This public lab has an independent Git history and an original renderer. The research credits and links to VIctory preserve the provenance trail. This project has no affiliation with Rockstar Games. Lab source and generated materials are offered under GPL-3.0-or-later. [Pinned upstream](https://github.com/Marvisak/VIctory/tree/ffe310eb2098e52169f4c44db5ffdabf43a72622) Â· [Redistribution and audit decision](reports/upstream-review.md) Â· [License](LICENSE)
 
 ### Participate
 
